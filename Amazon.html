@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Amazon – Mock Home</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Top Notice -->
+  <div class="top-banner">
+    <p>You are on a demo page. Shop deals just like on the real site.</p>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <a href="#" class="logo" aria-label="Amazon Home">
+      <span class="logo-box">a</span><span class="logo-text">Amazon</span>
+    </a>
+
+    <button class="deliver-to" aria-label="Choose your address">
+      <span class="deliver-line-1">Deliver to</span>
+      <span class="deliver-line-2">Select your address</span>
+    </button>
+
+    <!-- Search -->
+    <form class="search" role="search" aria-label="Sitewide">
+      <select class="search-select" aria-label="Search in">
+        <option value="all">All</option>
+        <option>Alexa Skills</option>
+        <option>Apps & Games</option>
+        <option>Books</option>
+        <option>Electronics</option>
+        <option>Fashion</option>
+      </select>
+      <input class="search-input" type="search" placeholder="Search Amazon" />
+      <button class="search-btn" aria-label="Search">
+        🔍
+      </button>
+    </form>
+
+    <nav class="header-cta">
+      <a href="#" class="lang">EN</a>
+      <a href="#" class="account">
+        <span class="small">Hello, sign in</span>
+        <span class="bold">Account & Lists ▾</span>
+      </a>
+      <a href="#" class="returns">
+        <span class="small">Returns</span>
+        <span class="bold">& Orders</span>
+      </a>
+      <a href="#" class="cart" aria-label="Cart">
+        🛒 <span class="cart-count">3</span>
+        <span class="bold">Cart</span>
+      </a>
+    </nav>
+  </header>
+
+  <!-- Secondary Nav -->
+  <div class="subnav">
+    <button class="hamburger" aria-label="All">
+      ☰ All
+    </button>
+    <a href="#">Today's Deals</a>
+    <a href="#">Customer Service</a>
+    <a href="#">Registry</a>
+    <a href="#">Gift Cards</a>
+    <a href="#">Sell</a>
+    <a href="#" class="right">Shop great deals now</a>
+  </div>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Back to Campus Savings</h1>
+      <p>Tech, supplies, and dorm essentials—priced to move.</p>
+      <a href="#" class="btn">Shop now</a>
+    </div>
+  </section>
+
+  <!-- Cards Grid -->
+  <main class="container">
+    <section class="card-grid">
+      <!-- Card 1 -->
+      <article class="card">
+        <h2>Electronics picks</h2>
+        <div class="card-grid-2">
+          <a href="#" class="mini">
+            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600&q=80" alt="Smartphone" />
+            <span>Phones</span>
+          </a>
+          <a href="#" class="mini">
+            <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=600&q=80" alt="Laptop" />
+            <span>Laptops</span>
+          </a>
+          <a href="#" class="mini">
+            <img src="https://images.unsplash.com/photo-1510511459019-5dda7724fd87?w=600&q=80" alt="Headphones" />
+            <span>Audio</span>
+          </a>
+          <a href="#" class="mini">
+            <img src="https://images.unsplash.com/photo-1495106245177-55dc6f43e83f?w=600&q=80" alt="Camera" />
+            <span>Cameras</span>
+          </a>
+        </div>
+        <a href="#" class="link">See more</a>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="card">
+        <h2>Home refresh</h2>
+        <img class="card-img" src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=1200&q=80" alt="Home decor" />
+        <a href="#" class="link">Shop home</a>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="card">
+        <h2>Gaming accessories</h2>
+        <div class="card-grid-2">
+          <a href="#" class="mini">
+            <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=600&q=80" alt="Controller" />
+            <span>Controllers</span>
+          </a>
+          <a href="#" class="mini">
+            <img src="71JhqDP1oTL.jpg" alt="Keyboard" />
+            <span>Keyboards</span>
+          </a>
+          <a href="#" class="mini">
+            <img src="headsat.avif" alt="Headset" />
+            <span>Headsets</span>
+          </a>
+          <a href="#" class="mini">
+            <img src="mouse.jpg" alt="Mouse" />
+            <span>Mice</span>
+          </a>
+        </div>
+        <a href="#" class="link">Shop gaming</a>
+      </article>
+
+      <!-- Card 4 -->
+      <article class="card">
+        <h2>Fashion finds</h2>
+        <img class="card-img" src="https://images.unsplash.com/photo-1520975916090-3105956dac38?w=1200&q=80" alt="Clothing" />
+        <a href="#" class="link">Explore fashion</a>
+      </article>
+    </section>
+
+    <!-- Carousel style product row -->
+    <section class="strip">
+      <h3>Popular picks</h3>
+      <div class="strip-scroller" role="list">
+        <!-- Repeatable product tiles -->
+        <a href="#" class="item" role="listitem">
+          <img src="https://images.unsplash.com/photo-1481277542470-605612bd2d61?w=800&q=80" alt="Smartwatch" />
+          <span class="price">₹3,999</span>
+        </a>
+        <a href="#" class="item" role="listitem">
+          <img src="speaker.jpg" alt="Bluetooth speaker" />
+          <span class="price">₹1,499</span>
+        </a>
+        <a href="#" class="item" role="listitem">
+          <img src="tablets.webp" alt="Tablet" />
+          <span class="price">₹12,990</span>
+        </a>
+        <a href="#" class="item" role="listitem">
+          <img src="https://images.unsplash.com/photo-1527430253228-e93688616381?w=800&q=80" alt="DSLR" />
+          <span class="price">₹38,990</span>
+        </a>
+        <a href="#" class="item" role="listitem">
+          <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800&q=80" alt="TV" />
+          <span class="price">₹24,990</span>
+        </a>
+        <a href="#" class="item" role="listitem">
+          <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=800&q=80" alt="Shoes" />
+          <span class="price">₹2,299</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Sign-in promo -->
+  <section class="signin-promo">
+    <p>See personalized recommendations</p>
+    <a href="#" class="btn btn-light">Sign in</a>
+    <p class="small">New customer? <a href="#">Start here.</a></p>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <a href="#" class="backtotop">Back to top ↑</a>
+
+    <div class="footer-links">
+      <div>
+        <h4>Get to Know Us</h4>
+        <a href="#">Careers</a>
+        <a href="#">Blog</a>
+        <a href="#">About Amazon</a>
+        <a href="#">Investor Relations</a>
+      </div>
+      <div>
+        <h4>Make Money with Us</h4>
+        <a href="#">Sell products</a>
+        <a href="#">Become an Affiliate</a>
+        <a href="#">Advertise</a>
+        <a href="#">Self-Publish</a>
+      </div>
+      <div>
+        <h4>Amazon Payment Products</h4>
+        <a href="#">Amazon Pay</a>
+        <a href="#">Credit Cards</a>
+        <a href="#">EMI</a>
+      </div>
+      <div>
+        <h4>Let Us Help You</h4>
+        <a href="#">COVID-19</a>
+        <a href="#">Your Account</a>
+        <a href="#">Returns Centre</a>
+        <a href="#">Help</a>
+      </div>
+    </div>
+
+    <div class="footer-bar">
+      <a href="#" class="logo mini" aria-label="Amazon Home">
+        <span class="logo-box">a</span><span class="logo-text">Amazon</span>
+      </a>
+      <div class="legal">
+        <a href="#">Conditions of Use</a>
+        <a href="#">Privacy Notice</a>
+        <a href="#">Interest-Based Ads</a>
+        <span>© 2025</span>
+      </div>
+    </div>
+  </footer>
+</body>
+<script src="script.js"></script>
+
+</html>
